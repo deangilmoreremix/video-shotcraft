@@ -95,6 +95,8 @@ import { ClipCard } from './assets/lib/ClipCard';
 - 循环素材建议 30fps、方形（运镜骨架按方形卡片标定）。
 
 参考 demo：`demos/ui-entrance/clipcard-looping/ClipCardLooping.tsx`
+（没有现成素材时，`assets/scripts/make-clipcard-sample.sh <项目目录>` 用 ffmpeg 生成一段 2s、30fps、方形、带测试音的
+`public/clips/clipcard-demo.mp4`，约 60KB，无第三方素材版权问题。）
 （回归三场景：muted=false 循环、startFrom>0+循环、短 Sequence 长 Composition）。
 
 ## 测试与验证
